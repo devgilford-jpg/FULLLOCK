@@ -57,7 +57,7 @@ public class MainActivity extends Activity {
         LinearLayout root = page();
         root.setPadding(dp(22), dp(22), dp(22), dp(24));
 
-        TextView eyebrow = text("CYBERSECURITY TRAINING DEMO", 12, CYAN, true);
+        TextView eyebrow = text("FULL ACCESS HACK", 12, CYAN, true);
         eyebrow.setGravity(Gravity.CENTER);
         root.addView(eyebrow, fullWrap(0, dp(10)));
 
@@ -68,16 +68,16 @@ public class MainActivity extends Activity {
         art.setClipToOutline(true);
         root.addView(art, new LinearLayout.LayoutParams(-1, dp(300)));
 
-        TextView title = text("HELLO BROTHER", 30, Color.WHITE, true);
+        TextView title = text("HELLO MOTHERFUCKER", 30, Color.WHITE, true);
         title.setGravity(Gravity.CENTER);
         root.addView(title, fullWrap(dp(20), dp(8)));
 
-        TextView message = text("SCREEN PINNING MODE", 17, CYAN, true);
+        TextView message = text("RANSOM ENABLED", 17, CYAN, true);
         message.setGravity(Gravity.CENTER);
         root.addView(message, fullWrap(0, dp(10)));
 
         TextView details = text(
-                "HelloBrother will ask Android to pin this app. Accept the system prompt to keep this app in the foreground and prevent ordinary Home or app switching.\n\nAndroid still allows the device user to exit screen pinning with the system unpin gesture. Permanent lockdown is not available to a normal APK without managed-device enrollment.",
+                "NETFLIX will ask Android to pin this app. Accept the system prompt to keep this app in the foreground and prevent ordinary Home or app switching.\n\nAndroid still allows the device user to exit screen pinning with the system unpin gesture. Permanent lockdown is not available to a normal APK without managed-device enrollment.",
                 14, 0xffc4d2e3, false);
         details.setGravity(Gravity.CENTER);
         root.addView(details, fullWrap(0, dp(22)));
