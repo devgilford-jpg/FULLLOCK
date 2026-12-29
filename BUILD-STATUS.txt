@@ -1,0 +1,6 @@
+SOURCE UPDATED: NON--DEVICE-OWNER SCREEN-PINNING MODE
+- Removed Device Owner enrollment requirement and admin/boot receivers.
+- App requests Android's built-in screen pinning automatically on launch via startLockTask().
+- Uses immersive full-screen UI and a retry button if the user declines the system prompt.
+- Android's system unpin gesture remains available; permanent lockdown is not possible for a normal APK.
+- Android Gradle build and physical-device testing have not been run in this environment.
